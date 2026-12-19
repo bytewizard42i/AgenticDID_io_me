@@ -23,6 +23,8 @@
 
 > **Midnight technical rule:** Follow the [DIDzM technical reference policy](../DIDzMonolith-docs/midnight/MIDNIGHT_TECHNICAL_REFERENCE_POLICY.md) for version-matched Compact syntax, SDK behavior, and evidence labels.
 
+Stage: DemoLand / TestWired (kernel seam via `midnight-modules/scoped-grant` v2). See [`ROADMAP.md`](ROADMAP.md) for active items and ZKIR baselines.
+
 ---
 
 ## The Problem
