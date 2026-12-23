@@ -27,6 +27,29 @@ Stage: DemoLand / TestWired (kernel seam via `midnight-modules/scoped-grant` v2)
 
 ---
 
+## Delegation in the Constellation Protocol
+
+The proposed [DIDz holder experience](https://github.com/bytewizard42i/didz-dapp-system#the-constellation-protocol)
+lets a person choose what to prove and what an agent may do. The distinction
+matters when the same person holds a qualification and manages a property.
+
+**Example** · A manager asks an agent to request a quote for work order
+48319 by Friday. The agent may request that quote from the named contractor.
+Approving the work, paying the invoice and accessing other properties all
+fall outside that permission.
+
+- **DIDz** would present the minimum evidence the manager agrees to share.
+  [RWAz](https://github.com/bytewizard42i/RWAz) supplies the relevant asset facts.
+- **AgenticDID** would check the agent, permitted action, recipient, work order
+  and deadline. Reject a different order, an expired grant or a revoked grant.
+- **Midnight Passport** is a proposed sign-in option. A successful sign-in
+  grants the agent no authority. Spending would require separate approval.
+
+The [existing scoped-grant work](ROADMAP.md) and this proposed cross-engine
+example have different evidence. The combined Passport flow remains untested.
+
+[Agent authority design](docs/ENGINE_REFERENCE.md) · [Passport planning](docs/PASSPORT_AGENTIC_COMMERCE_ALIGNMENT.md)
+
 ## The Problem
 
 AI agents are everywhere, shopping, scheduling, negotiating, managing portfolios. But how do you know the agent contacting your bank is *actually authorized by you*? How does the bank verify that without learning everything about you?
